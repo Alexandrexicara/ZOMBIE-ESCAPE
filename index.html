@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111820"><title>ZOMBIE ESCAPE — A Última Fuga</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-shell">
+<header><div><strong>ZOMBIE ESCAPE</strong><small>A ÚLTIMA FUGA</small></div><div id="phase-label">FASE 1 / 7</div></header>
+<div id="hud"><span id="health">♥ 100</span><span id="ammo">MUNIÇÃO ∞</span><span id="weapon">PISTOLA</span><span id="objective">Encontre uma saída!</span></div>
+<canvas id="game" width="960" height="540" aria-label="Jogo Zombie Escape"></canvas>
+<div id="controls"><div class="move"><button data-key="up">▲</button><div><button data-key="left">◀</button><button data-key="down">▼</button><button data-key="right">▶</button></div></div><div class="actions"><button id="aim">MIRAR</button><button id="fire">ATIRAR</button><button id="switch">TROCAR ARMA</button><button id="use">USAR / RESGATAR</button></div></div>
+<div id="overlay"><h1>ZOMBIE ESCAPE</h1><p>Sobreviva às 7 fases. Resgate a sobrevivente e alcance a lancha.</p><button id="start">INICIAR FUGA</button></div>
+<footer>WASD / setas para mover • Espaço atira • Q troca arma • E interage</footer>
+</div><script src="game.js"></script>
+</body></html>
